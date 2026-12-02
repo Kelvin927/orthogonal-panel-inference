@@ -1,0 +1,84 @@
+{
+  "status": "EXECUTED_SOURCE_ALIGNED_LASSO_ALGORITHM_COMPARISON",
+  "source": "https://arxiv.org/html/2608.01137v1",
+  "original_paper_tables_reproduced": false,
+  "source_authors_code_used": false,
+  "all_literal_source_assumptions_verified": false,
+  "source_locator": [
+    "(2.13)--(2.14)",
+    "(3.17)",
+    "Algorithm 1: DML2",
+    "Table B.1: minimum-CV-error Lasso"
+  ],
+  "seed": 20261129,
+  "repetitions": 60,
+  "sizes": [
+    100,
+    400
+  ],
+  "scenarios": [
+    "strong_proxy",
+    "slow_proxy",
+    "rank_underselection"
+  ],
+  "truth": 1.4,
+  "t": 8,
+  "p": 16,
+  "true_rank": 2,
+  "outer_folds": 2,
+  "inner_folds": 3,
+  "rank_alpha": 0.05,
+  "penalty_fractions": [
+    1.0,
+    0.756646727558943,
+    0.5725142703256574,
+    0.43319104912270473,
+    0.32777258972651985,
+    0.24800805740009124,
+    0.18765448504002957,
+    0.141988152017297,
+    0.1074348705760295,
+    0.0812902432470713,
+    0.061507996535366954,
+    0.04653982429719222,
+    0.03521420575563868,
+    0.026644713548591298,
+    0.020160635313287042,
+    0.015254478735307902,
+    0.01154225141568821,
+    0.008733406762343058,
+    0.006608103647168023,
+    0.005
+  ],
+  "raw_rows": 3600,
+  "fold_rows": 4320,
+  "summary_rows": 60,
+  "software": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "sklearn": "1.6.1"
+  },
+  "script_sha256": "cb8ec5bb9a69ffef1024b9975c976e909c709c5e8ccf17fbec7264467ed1f254",
+  "projection_module_sha256": "3cb1c30eefb0a53f57731dae5f07e29d4b9e72ed38d54c68ebc9ab9b5f6e4b43",
+  "output_sha256": {
+    "replications.csv": "4fc8563e5d0975e4e5b7543a1ef6c898a10607dd50f8407d10dd5b6d10d5ceb5",
+    "fold_diagnostics.csv": "b9129b7a6b5da2b64e427e5f9ce52cda6e8ff65b4a469aab0dd083dca00b0b6f",
+    "summary.csv": "ebedb5c58e0a2641391f688df97ad44e40df62dc49263ea146189e640eda8625",
+    "manuscript_table.tex": "ee7f7e43448c1f3d746592992193b7fe13d95f9f2af5aff2de99aeda274c7e48"
+  },
+  "implementation_choices": [
+    "Two unit outer folds; three grouped inner folds",
+    "20 descending penalty fractions; training-only RMS scales; no intercept",
+    "Conventional unit-cluster sandwich without degrees-of-freedom correction"
+  ],
+  "limitations": [
+    "Not the source's published Monte Carlo DGP, tables, software or application",
+    "Fixed T is not its joint N,T asymptotic sequence",
+    "Gaussian data are outside the main bounded-envelope deletion interface",
+    "Slow-proxy cells increase covariate noise with N",
+    "Rank-underselection cells violate the relative-threshold signal margin",
+    "Source literal conditional expectation of X's own residual is not repaired by this algorithmic comparison"
+  ],
+  "distribution_source_sha256": "51d5507ff3fec18f049f6b31c7833611a63efdfc3c84d8bdd053b9193cd42848",
+  "source_binding_scope": "script_sha256 identifies the recorded execution source; distribution_source_sha256 identifies the normalized source. No new simulation is implied."
+}

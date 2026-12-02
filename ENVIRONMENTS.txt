@@ -1,0 +1,27 @@
+REFERENCE ENVIRONMENTS AND REPRODUCTION LIMITS
+
+Mechanism reference: Python 3.13.7, NumPy 2.3.3.
+CCE/CPC reference: Python 3.9.6, NumPy 1.26.4; CPC scikit-learn 1.6.1.
+The prior feedback environment used SciPy 1.13.1. The application/resampling
+execution JSON retains the exact packages reported for that execution.
+These records describe completed runs, not a newly tested clean installation.
+
+For inspection on the current host, direct installed packages are NumPy 2.3.3,
+pandas 2.3.3, SciPy 1.16.2, scikit-learn 1.7.2, certifi 2025.10.5,
+SymPy 1.14.0, Matplotlib 3.10.6 and PyMuPDF 1.28.2.
+The requirements files are direct-package references, not a complete
+transitive lock or a guarantee of identical floating-point results on another
+Python version, BLAS library or OS. TeX/fonts are separate dependencies.
+
+The default quick check uses only Python's standard library. Extended finite
+controls need NumPy/SymPy, and figure replay needs its own requirements.
+Fresh model execution is opt-in. It was not run while assembling this package.
+For a new simulation replay, compare every CSV field, exact rank/coverage
+indicator, fold assignment and coefficient hash, not only rounded tables.
+The original field-complete comparator is in checks/compare.py: numerical
+tolerance is 1e-10 + 1e-8*abs(reference); coefficient hashes remain strict.
+Small numerical tolerances do not authorize different designs or seeds.
+
+The archived CSV files retain their original line endings. .gitattributes
+disables Git newline conversion for CSVs and treats CRLF endings as intentional
+for whitespace checks. Do not normalize these files and retain their old hashes.

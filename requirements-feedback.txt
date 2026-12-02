@@ -1,0 +1,4 @@
+# Direct historical comparator versions; use a compatible Python 3.9 setup.
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.6.1

@@ -1,0 +1,7 @@
+# Direct packages installed on the current inspection host; not a full lock.
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.16.2
+scikit-learn==1.7.2
+certifi==2025.10.5
+sympy==1.14.0

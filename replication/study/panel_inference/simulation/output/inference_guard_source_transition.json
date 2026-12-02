@@ -1,0 +1,27 @@
+{
+  "scope": "Reviewed post-generation failure guards; original Monte Carlo records are not regenerated or relabelled",
+  "source_snapshot_checkpoint": "7872ba95b239634f50af9aef4a29d61a9ed7a1e1",
+  "changes": {
+    "cce_feedback_comparison.py": {
+      "generation_source_sha256": "0dd66033980b7a628f9e7676fd3c6dee9c1d3f809ff84afe2b33eb082cda8df0",
+      "current_source_sha256": "0348dc77c19cb488a07da88dce7ab18489c3ba1c740aa27ca817772e3a825131",
+      "archive": "archive/cce_feedback_generation.py",
+      "change": "Reject nonfinite or degenerate inference; preserve zero naive variance as a BSW diagnostic and check corrected variance separately",
+      "upstream_generation_source_sha256": "6461851a488ec9e308b467f8f4feee79669f0206d4668d4e3e8f3365e57b6c9c",
+      "upstream_current_source_sha256": "37af9fee9abe2240b94c39b6b36d511eb6312012a4a36e31b0829c1a1e752cf5",
+      "distribution_normalization": "Paths and editorial labels only; numerical source structure checked; no new experiment."
+    },
+    "cpc2026_lasso_benchmark.py": {
+      "generation_source_sha256": "cb8ec5bb9a69ffef1024b9975c976e909c709c5e8ccf17fbec7264467ed1f254",
+      "current_source_sha256": "51d5507ff3fec18f049f6b31c7833611a63efdfc3c84d8bdd053b9193cd42848",
+      "archive": "archive/cpc_lasso_generation.py",
+      "change": "Reject nonfinite denominator, coefficient or nonpositive fitted-score variance before returning a Wald result",
+      "upstream_generation_source_sha256": "cb8ec5bb9a69ffef1024b9975c976e909c709c5e8ccf17fbec7264467ed1f254",
+      "upstream_current_source_sha256": "51d5507ff3fec18f049f6b31c7833611a63efdfc3c84d8bdd053b9193cd42848",
+      "distribution_normalization": "Paths and editorial labels only; numerical source structure checked; no new experiment."
+    }
+  },
+  "finite_behavior_test": "../reviews/verify_sieve_and_inference_failures.py",
+  "full_simulation_rerun": false,
+  "scientific_certification": false
+}

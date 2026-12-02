@@ -1,0 +1,3 @@
+# XeLaTeX and TeX Gyre fonts must also be installed outside pip.
+matplotlib==3.10.6
+PyMuPDF==1.28.2

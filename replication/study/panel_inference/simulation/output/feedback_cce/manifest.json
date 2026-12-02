@@ -1,0 +1,53 @@
+{
+  "status": "EXECUTED_PUBLISHED_BSW_FORMULA_COMPARISON",
+  "seed": 20261128,
+  "repetitions_per_cell": 300,
+  "sample_sizes": [
+    200,
+    800,
+    3200
+  ],
+  "truth": 1.4,
+  "source": "https://doi.org/10.1080/07474938.2026.2615434",
+  "source_version": "Econometric Reviews 45(5), 760--772",
+  "author_source_page": "https://sites.google.com/view/nicholaslbrown/research",
+  "author_linked_pdf": "https://drive.google.com/file/d/1GpcIuO0LQnMs4uw9cH_XpbDDS_pEjy88/view",
+  "checked_source_pdf_sha256": "0ad27d43a81f96bb6fef671c077c61fe80540cd0bdc51989dc7d5e6eab6abec8",
+  "final_2026_formula_implementation_verified": true,
+  "final_online_proof_appendix_checked": false,
+  "final_2026_article_reproduced": false,
+  "chen_implementation_present": false,
+  "sign_discrepancy": "Published equations (33) and (39) use the negative Jacobian implemented here; the opposite arXiv v1 sign is retained only as a historical diagnostic.",
+  "checks": {
+    "maximum_central_difference_error": 6.579543576634705e-10,
+    "maximum_kronecker_error": 4.440892098500626e-16,
+    "population_gradient_equals_minus_kappa_b_over_T": true,
+    "two_dimensional_derivative": [
+      [
+        -0.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -0.0
+      ]
+    ]
+  },
+  "rows": 21600,
+  "summary_rows": 72,
+  "script_sha256": "6461851a488ec9e308b467f8f4feee79669f0206d4668d4e3e8f3365e57b6c9c",
+  "output_sha256": {
+    "summary.csv": "a053ca7bb6a7ecf7ace8723cbf4a8c38912a3cc05d3b54c039274dfa417f3f87",
+    "replications.csv": "4654bd85b929e7479c4a0b645ec59d78aff6603bf41e24fdfb9de68c0c34bfe6",
+    "manuscript_table.tex": "399edc1a0112aba62e467e5d65427366cf139a0f34e3b7897249dbeb74417fde"
+  },
+  "limitations": [
+    "Synthetic Gaussian one-factor, one-regressor submodel only",
+    "Oracle regression nuisances; not a high-dimensional learner benchmark",
+    "kappa=2 violates the manuscript quadratic leakage but retains projected exogeneity",
+    "Published formulas in one-regressor submodel, not full-article numerical reproduction or online-proof audit",
+    "Finite Monte Carlo uncertainty; no method ranked by point coverage alone"
+  ],
+  "distribution_source_sha256": "0348dc77c19cb488a07da88dce7ab18489c3ba1c740aa27ca817772e3a825131",
+  "source_binding_scope": "script_sha256 identifies the recorded execution source; distribution_source_sha256 identifies the normalized source. No new simulation is implied."
+}

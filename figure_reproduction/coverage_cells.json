@@ -1,0 +1,157 @@
+{
+  "status": "GENERATED_FROM_ARCHIVED_SUMMARIES",
+  "source_sha256": "38504fc6d3b557d3dbc40204d71b2ef17c0aca13885cf5fa6fc8c600888bf692",
+  "cells": [
+    {
+      "scenario": "oracle_random_scale",
+      "units": 100,
+      "coverage": 0.931,
+      "replications": 1000,
+      "wilson_low": 0.9135852797713628,
+      "wilson_high": 0.9451160544140889
+    },
+    {
+      "scenario": "oracle_random_scale",
+      "units": 400,
+      "coverage": 0.952,
+      "replications": 1000,
+      "wilson_low": 0.936933911349866,
+      "wilson_high": 0.963606698979192
+    },
+    {
+      "scenario": "oracle_random_scale",
+      "units": 1000,
+      "coverage": 0.95,
+      "replications": 1000,
+      "wilson_low": 0.9346861797557492,
+      "wilson_high": 0.9618697376072513
+    },
+    {
+      "scenario": "training_random_scale",
+      "units": 100,
+      "coverage": 0.918,
+      "replications": 1000,
+      "wilson_low": 0.8993527833262955,
+      "wilson_high": 0.9334480465797805
+    },
+    {
+      "scenario": "training_random_scale",
+      "units": 400,
+      "coverage": 0.947,
+      "replications": 1000,
+      "wilson_low": 0.9313253831625082,
+      "wilson_high": 0.9592534947514054
+    },
+    {
+      "scenario": "training_random_scale",
+      "units": 1000,
+      "coverage": 0.941,
+      "replications": 1000,
+      "wilson_low": 0.9246390972285408,
+      "wilson_high": 0.9539857017871995
+    },
+    {
+      "scenario": "full_random_scale",
+      "units": 100,
+      "coverage": 0.911,
+      "replications": 1000,
+      "wilson_low": 0.8917426484378812,
+      "wilson_high": 0.9271117560869926
+    },
+    {
+      "scenario": "full_random_scale",
+      "units": 400,
+      "coverage": 0.951,
+      "replications": 1000,
+      "wilson_low": 0.9358092984933898,
+      "wilson_high": 0.9627389653526394
+    },
+    {
+      "scenario": "full_random_scale",
+      "units": 1000,
+      "coverage": 0.943,
+      "replications": 1000,
+      "wilson_low": 0.9268629323405141,
+      "wilson_high": 0.9557465596412841
+    },
+    {
+      "scenario": "full_weak_gap",
+      "units": 100,
+      "coverage": 0.071,
+      "replications": 1000,
+      "wilson_low": 0.056669695350451466,
+      "wilson_high": 0.08861366343015481
+    },
+    {
+      "scenario": "full_weak_gap",
+      "units": 400,
+      "coverage": 0.0,
+      "replications": 1000,
+      "wilson_low": 2.168404344971009e-19,
+      "wilson_high": 0.0038267584855551234
+    },
+    {
+      "scenario": "full_weak_gap",
+      "units": 1000,
+      "coverage": 0.0,
+      "replications": 1000,
+      "wilson_low": 2.168404344971009e-19,
+      "wilson_high": 0.0038267584855551234
+    },
+    {
+      "scenario": "nuisance_boundary",
+      "units": 100,
+      "coverage": 0.019,
+      "replications": 1000,
+      "wilson_low": 0.012196885750790904,
+      "wilson_high": 0.02948445591231312
+    },
+    {
+      "scenario": "nuisance_boundary",
+      "units": 400,
+      "coverage": 0.013,
+      "replications": 1000,
+      "wilson_low": 0.0076128203893510256,
+      "wilson_high": 0.022114442375579666
+    },
+    {
+      "scenario": "nuisance_boundary",
+      "units": 1000,
+      "coverage": 0.017,
+      "replications": 1000,
+      "wilson_low": 0.010640689856816328,
+      "wilson_high": 0.027055958840229925
+    },
+    {
+      "scenario": "full_random_mean",
+      "units": 100,
+      "coverage": 0.023,
+      "replications": 1000,
+      "wilson_low": 0.015374276932992918,
+      "wilson_high": 0.03427645066222667
+    },
+    {
+      "scenario": "full_random_mean",
+      "units": 400,
+      "coverage": 0.0,
+      "replications": 1000,
+      "wilson_low": 2.168404344971009e-19,
+      "wilson_high": 0.0038267584855551234
+    },
+    {
+      "scenario": "full_random_mean",
+      "units": 1000,
+      "coverage": 0.0,
+      "replications": 1000,
+      "wilson_low": 2.168404344971009e-19,
+      "wilson_high": 0.0038267584855551234
+    }
+  ],
+  "point_font_size": 13,
+  "canvas_inches": [
+    6.0,
+    4.7
+  ],
+  "simulation_rerun": false,
+  "uncertainty": "Pointwise 95% Wilson Monte Carlo intervals, not data confidence intervals."
+}

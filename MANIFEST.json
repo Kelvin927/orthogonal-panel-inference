@@ -1,0 +1,282 @@
+{
+  "format": "replication-manifest-v1",
+  "license": "MIT",
+  "reference_archive_manifest_sha256": "72507aadfcbd599f7195cf73c3f333feab7b6fdfd68b714d4065dbf43a501e18",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 117,
+      "sha256": "106bc8227a3d2a457a94b50dc5ee46f84168fdcfa7c6effa39f93b649a8052b8"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 66,
+      "sha256": "8e82e0ce56ad613155cc8b73cbe759409a47e4e5f6f567f6b6c81d9b5b1cc407"
+    },
+    {
+      "path": "DATA_ACCESS.txt",
+      "bytes": 1394,
+      "sha256": "5513169b9f9c308e50eee6c3304802a3c928be7fa5099bbc87b647d9496131fa"
+    },
+    {
+      "path": "ENVIRONMENTS.txt",
+      "bytes": 1649,
+      "sha256": "b0047e6a66cc2ee9c802d3e692befe53275d2b39100d95f98970847538441d82"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1067,
+      "sha256": "0607d15713fcc085149c2d8ea982da34298e55d524c6627f2a4b1c5fc336867c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7141,
+      "sha256": "971b2dfb32990593884c696f1f90cadd15bf491a1a4de8cab31b9ce3d58fbb0e"
+    },
+    {
+      "path": "REFERENCE_PROVENANCE.json",
+      "bytes": 14161,
+      "sha256": "d63b72a8b9b7dceb4996c183246bc4e4b1b3c7bf67f7ac382abc845406b361a7"
+    },
+    {
+      "path": "checks/compare.py",
+      "bytes": 3514,
+      "sha256": "fa27b7fe6aeeadd04ac9f52582a46f0593049d7c5ba976a9345864bd32bfc71d"
+    },
+    {
+      "path": "checks/verify_resampling.py",
+      "bytes": 6175,
+      "sha256": "011ae33e6cd79252f23f10d0775d697ed8dae72c45b3e45f84a480a09ab84cc9"
+    },
+    {
+      "path": "compare_run.py",
+      "bytes": 5510,
+      "sha256": "69fc0ffacc6eff41b8dab54c25f383d9a9d97724a7d1eb6eeedc11a33c5f61c7"
+    },
+    {
+      "path": "current_resampling/draws.csv",
+      "bytes": 441912,
+      "sha256": "b8a8db1a27afa125131bd77f6e648359288cbb4ebc236f3d4ff12129f96c95ba"
+    },
+    {
+      "path": "current_resampling/execution.json",
+      "bytes": 5800,
+      "sha256": "1d4d8ff15bd9092fb1960704aa24d9bd16354af8d247521e50ad62175550a141"
+    },
+    {
+      "path": "current_resampling/randomization_tools.py",
+      "bytes": 2996,
+      "sha256": "ef9559dc277ae89928d69a5ab424594073b2d5eae5243328036c45e477601317"
+    },
+    {
+      "path": "current_resampling/report.json",
+      "bytes": 1284,
+      "sha256": "b611503b9112e7209665a3946d57b33b5cfe17100b62dda6e66533dbff2fc06d"
+    },
+    {
+      "path": "current_resampling/run_resampling.py",
+      "bytes": 9857,
+      "sha256": "c8e400d5910c69dd9bedde6fe2038433e51309344422d86a430ecab7aafbd31b"
+    },
+    {
+      "path": "current_resampling/test_randomization.py",
+      "bytes": 4001,
+      "sha256": "be83f19dc6f9ca8b2ae06762924a2711f879cd98a3d1425793181c5b378bef22"
+    },
+    {
+      "path": "figure_reproduction/README.txt",
+      "bytes": 956,
+      "sha256": "57c4fbeb4770efad0ae1456482ef87399e6e81a804d73ab25fe6266061bc02ce"
+    },
+    {
+      "path": "figure_reproduction/check.py",
+      "bytes": 1885,
+      "sha256": "be1b73b1a0165fba1249724616f241e01e08baa056e9d2c9118105e4e7c46914"
+    },
+    {
+      "path": "figure_reproduction/coverage_cells.json",
+      "bytes": 4078,
+      "sha256": "002d4e9282e58b12cfe531289b75f2e54e6365681b38f076fda9d6ac48cadaf0"
+    },
+    {
+      "path": "figure_reproduction/draw_coverage.py",
+      "bytes": 5175,
+      "sha256": "4ea2321e91422e309b6c82962d7c4617c873b6fad5740d51d2e2c2dd48a2dd2f"
+    },
+    {
+      "path": "figures/gate_coverage_journal.pdf",
+      "bytes": 9380,
+      "sha256": "82588efa90d0ab7df7d9338fdd2f31cf2d63013e774416a2809e5a27e1438cbd"
+    },
+    {
+      "path": "quick_check.py",
+      "bytes": 7553,
+      "sha256": "81634e92a33cfcdfe9d9832ea67b707b92540b8f5ac75bf4a5ff37b684ec6e49"
+    },
+    {
+      "path": "replication/study/panel_inference/application/output/hhy2014_conjoint_application.json",
+      "bytes": 272148,
+      "sha256": "f045415f5e326ba53dd305e0b69625d0d45d216980649fe87879e64da0fc96c0"
+    },
+    {
+      "path": "replication/study/panel_inference/application/output/hhy2014_conjoint_diagnostics.csv",
+      "bytes": 962,
+      "sha256": "afe5f2568c1d563fabf98699441607684d6688279441acb69f4b84dc4ca7a575"
+    },
+    {
+      "path": "replication/study/panel_inference/application/output/hhy2014_conjoint_resampling.json",
+      "bytes": 1286,
+      "sha256": "ad4ed330fceae023d4b46bf998b02e742b8b5e0c0ba7e21c5ad33856654d9f00"
+    },
+    {
+      "path": "replication/study/panel_inference/application/output/hhy2014_conjoint_sensitivity.csv",
+      "bytes": 621,
+      "sha256": "e2ae3591ec56df4b0bbcde05f9894169a4166fbbd90ec813bf67aa30363ed622"
+    },
+    {
+      "path": "replication/study/panel_inference/application/run_hhy2014_conjoint_application.py",
+      "bytes": 40230,
+      "sha256": "cb795bcb9e1bd13f38557da1b2976b866ec7a2d1e15b4205386b7a133c361b3c"
+    },
+    {
+      "path": "replication/study/panel_inference/reproduction/cpc2026_skeleton.py",
+      "bytes": 21566,
+      "sha256": "3cb1c30eefb0a53f57731dae5f07e29d4b9e72ed38d54c68ebc9ab9b5f6e4b43"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/archive/cce_feedback_generation.py",
+      "bytes": 14311,
+      "sha256": "0dd66033980b7a628f9e7676fd3c6dee9c1d3f809ff84afe2b33eb082cda8df0"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/archive/cpc_lasso_generation.py",
+      "bytes": 18259,
+      "sha256": "cb8ec5bb9a69ffef1024b9975c976e909c709c5e8ccf17fbec7264467ed1f254"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/cce_feedback_comparison.py",
+      "bytes": 14913,
+      "sha256": "0348dc77c19cb488a07da88dce7ab18489c3ba1c740aa27ca817772e3a825131"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/cpc2026_lasso_benchmark.py",
+      "bytes": 18462,
+      "sha256": "51d5507ff3fec18f049f6b31c7833611a63efdfc3c84d8bdd053b9193cd42848"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/full_estimator_integration.py",
+      "bytes": 16834,
+      "sha256": "694546b51c723f1451bb46cb6b1ad28a5a707ff5c18577457d65f7a7cbf850b4"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/generation_provenance.py",
+      "bytes": 1559,
+      "sha256": "cec09aef22a9a699325c10d8ad05502050347ab9b7182a02a82346d374b7a45f"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cce/manifest.json",
+      "bytes": 2414,
+      "sha256": "114c8b5b8b4927568d1b871227059456ec517f90c43544ad006d0c2dd25dcaba"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cce/manuscript_table.tex",
+      "bytes": 971,
+      "sha256": "399edc1a0112aba62e467e5d65427366cf139a0f34e3b7897249dbeb74417fde"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cce/replications.csv",
+      "bytes": 2375329,
+      "sha256": "4654bd85b929e7479c4a0b645ec59d78aff6603bf41e24fdfb9de68c0c34bfe6"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cce/summary.csv",
+      "bytes": 14773,
+      "sha256": "a053ca7bb6a7ecf7ace8723cbf4a8c38912a3cc05d3b54c039274dfa417f3f87"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cpc_lasso/fold_diagnostics.csv",
+      "bytes": 2200580,
+      "sha256": "b9129b7a6b5da2b64e427e5f9ce52cda6e8ff65b4a469aab0dd083dca00b0b6f"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cpc_lasso/manifest.json",
+      "bytes": 2904,
+      "sha256": "a259b92bccbfcc17747ab71548ac821342de3069b87b3116c47755fac397b853"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cpc_lasso/manuscript_table.tex",
+      "bytes": 1245,
+      "sha256": "ee7f7e43448c1f3d746592992193b7fe13d95f9f2af5aff2de99aeda274c7e48"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cpc_lasso/replications.csv",
+      "bytes": 905506,
+      "sha256": "4fc8563e5d0975e4e5b7543a1ef6c898a10607dd50f8407d10dd5b6d10d5ceb5"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/feedback_cpc_lasso/summary.csv",
+      "bytes": 16200,
+      "sha256": "ebedb5c58e0a2641391f688df97ad44e40df62dc49263ea146189e640eda8625"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/full_estimator_integration.json",
+      "bytes": 18731,
+      "sha256": "38504fc6d3b557d3dbc40204d71b2ef17c0aca13885cf5fa6fc8c600888bf692"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/full_estimator_integration_raw.csv",
+      "bytes": 4254080,
+      "sha256": "60d9bc7abf7c51fda22855f2ed23710ac7d5e872af5e9da650d4d9462a3cb0fb"
+    },
+    {
+      "path": "replication/study/panel_inference/simulation/output/inference_guard_source_transition.json",
+      "bytes": 1930,
+      "sha256": "faaf3fff3c8b0a273a8e2e72c6d3687bd7240a86e7ddab758b8eebdd8ca14910"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 4816,
+      "sha256": "20ad1c77247bbb5fb368a97a9691a7d99c702f65cfec1476e2e08b3dc4bf5bc7"
+    },
+    {
+      "path": "requirements-feedback.txt",
+      "bytes": 124,
+      "sha256": "4ad08f71b0bbcd1f001567f7240699ef2a5d1957d73c1bc35ca03136a73e228c"
+    },
+    {
+      "path": "requirements-figure.txt",
+      "bytes": 100,
+      "sha256": "25c3fd3b2eea13689ee21983354e8391c9ac2c81fd470a47a4c3eff92075ba90"
+    },
+    {
+      "path": "requirements-runtime.txt",
+      "bytes": 171,
+      "sha256": "7dacb94fb775ff799b06e7e041cdd6a3db31fd746742f8041f8407fa37d20fe4"
+    },
+    {
+      "path": "theory/proof_checks/nodewise/check.py",
+      "bytes": 9296,
+      "sha256": "a3bb64df250fede465808cf76313a134e8068b93edc19a32ef666496fa7ded1c"
+    },
+    {
+      "path": "theory/proof_checks/primitive_design/check.py",
+      "bytes": 6946,
+      "sha256": "aa33ce07127168aadb03cc1fa487cbfc1b33b7fd7ab32a9d71978b87c37cbfa0"
+    },
+    {
+      "path": "theory/proof_checks/uniform_transfer/check.py",
+      "bytes": 6904,
+      "sha256": "87c0e922f3bef63cda68eeba1ac4176f934d46ce8c89b01b0631e67e9fc49163"
+    },
+    {
+      "path": "theory/source_review/check_joint.py",
+      "bytes": 8926,
+      "sha256": "6d9f8080fd3a1052ff43da2e725b417261b8f3d8cd98dde3a026b6c088aa64d4"
+    },
+    {
+      "path": "theory/test_math.py",
+      "bytes": 6686,
+      "sha256": "b36b9f700850423e5830715eb64ab99fd4a2e691846567dcc19a1d846555cdc7"
+    }
+  ]
+}

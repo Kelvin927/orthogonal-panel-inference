@@ -1,0 +1,28 @@
+\begin{table}[H]
+\centering
+\caption{Source-aligned Lasso comparison at $N=400$, $\rho=0.55$; 60 replications per design.}
+\label{tab:feedback-cpc-lasso}
+\begin{tabularx}{\textwidth}{@{}Yrrrr@{}}
+\toprule
+Method & RMSE & Mean SE & Coverage & Rank rate \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{strong proxy}} \\
+Chen v1 algorithm, Lasso & 0.0217 & 0.0203 & 0.933 & 1.000 \\
+Honest projection, Lasso & 0.0217 & 0.0203 & 0.933 & 1.000 \\
+Oracle projection, Lasso & 0.0217 & 0.0203 & 0.933 & 1.000 \\
+Oracle projection and nuisances & 0.0224 & 0.0203 & 0.933 & 1.000 \\
+\addlinespace
+\multicolumn{5}{@{}l}{\textit{slow proxy}} \\
+Chen v1 algorithm, Lasso & 0.0183 & 0.0203 & 0.983 & 1.000 \\
+Honest projection, Lasso & 0.0185 & 0.0203 & 0.983 & 1.000 \\
+Oracle projection, Lasso & 0.0186 & 0.0203 & 0.983 & 1.000 \\
+Oracle projection and nuisances & 0.0179 & 0.0203 & 0.983 & 1.000 \\
+\addlinespace
+\multicolumn{5}{@{}l}{\textit{rank underselection}} \\
+Chen v1 algorithm, Lasso & 0.2252 & 0.0228 & 0.000 & 0.000 \\
+Honest projection, Lasso & 0.2252 & 0.0228 & 0.000 & 0.000 \\
+Oracle projection, Lasso & 0.0196 & 0.0205 & 0.967 & 1.000 \\
+Oracle projection and nuisances & 0.0197 & 0.0205 & 0.967 & 1.000 \\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,231 @@
+{
+  "status": "PASS_CURRENT_TOTAL_STATISTIC_RESAMPLING",
+  "application_sha256": "7fe49b888884bf4a45aa1443dd309ad02f41c4799485cf16a0d6da004c9277d6",
+  "raw_sha256": "b5d423e9c7e6daa9b0a2708e0e715f025094a51b32eafc3ad2220fa3ef198774",
+  "entrypoint_sha256": "18619762ce5a825f267097281215782ead012d46de17a654668545856db32c1f",
+  "tools_sha256": "ef9559dc277ae89928d69a5ab424594073b2d5eae5243328036c45e477601317",
+  "environment": {
+    "python": "3.13.7",
+    "packages": {
+      "numpy": "2.3.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.2",
+      "scikit-learn": "1.7.2"
+    }
+  },
+  "fit_count": 3525,
+  "complete_CV_blocks": 25,
+  "blocks": [
+    {
+      "outer_fold": 0,
+      "task": 0,
+      "selected_alpha": 0.009182542835656282,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 0,
+      "task": 1,
+      "selected_alpha": 0.016681005372000575,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 0,
+      "task": 2,
+      "selected_alpha": 0.016681005372000575,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 0,
+      "task": 3,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 0,
+      "task": 4,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 1,
+      "task": 0,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 1,
+      "task": 1,
+      "selected_alpha": 0.009182542835656282,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 1,
+      "task": 2,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 1,
+      "task": 3,
+      "selected_alpha": 0.016681005372000575,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 1,
+      "task": 4,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 2,
+      "task": 0,
+      "selected_alpha": 0.006812920690579608,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 2,
+      "task": 1,
+      "selected_alpha": 0.02248287530809001,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 2,
+      "task": 2,
+      "selected_alpha": 0.016681005372000575,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 2,
+      "task": 3,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 2,
+      "task": 4,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 3,
+      "task": 0,
+      "selected_alpha": 0.009182542835656282,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 3,
+      "task": 1,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 3,
+      "task": 2,
+      "selected_alpha": 0.016681005372000575,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 3,
+      "task": 3,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 3,
+      "task": 4,
+      "selected_alpha": 0.009182542835656282,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 4,
+      "task": 0,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 4,
+      "task": 1,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 4,
+      "task": 2,
+      "selected_alpha": 0.012376350284724814,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 4,
+      "task": 3,
+      "selected_alpha": 0.016681005372000575,
+      "inner_fits": 140
+    },
+    {
+      "outer_fold": 4,
+      "task": 4,
+      "selected_alpha": 0.016681005372000575,
+      "inner_fits": 140
+    }
+  ],
+  "selected_alphas": [
+    [
+      0.009182542835656282,
+      0.016681005372000575,
+      0.016681005372000575,
+      0.012376350284724814,
+      0.012376350284724814
+    ],
+    [
+      0.012376350284724814,
+      0.009182542835656282,
+      0.012376350284724814,
+      0.016681005372000575,
+      0.012376350284724814
+    ],
+    [
+      0.006812920690579608,
+      0.02248287530809001,
+      0.016681005372000575,
+      0.012376350284724814,
+      0.012376350284724814
+    ],
+    [
+      0.009182542835656282,
+      0.012376350284724814,
+      0.016681005372000575,
+      0.012376350284724814,
+      0.009182542835656282
+    ],
+    [
+      0.012376350284724814,
+      0.012376350284724814,
+      0.012376350284724814,
+      0.016681005372000575,
+      0.016681005372000575
+    ]
+  ],
+  "warning_categories": {},
+  "maximum_iterations": 262,
+  "seed": 5902,
+  "batch": 137,
+  "multiplier_draws": 9999,
+  "randomization_draws": 9999,
+  "total_statistic_zero_convention": "zero for numerator=denominator=0; not a coefficient CI",
+  "projector_implementation": "explicit task centering; constant integer contrasts map to exact zero",
+  "actual_zero_denominator_draws": 0,
+  "minimum_randomization_denominator": 0.38000000000000006,
+  "exceedances": 20,
+  "scientific_assumptions_verified": false,
+  "Wald_coverage_verified": false,
+  "all_studies_reproduced": false,
+  "scientific_validity_certified": false,
+  "elapsed_seconds": 37.731877041995176,
+  "report_sha256": "b611503b9112e7209665a3946d57b33b5cfe17100b62dda6e66533dbff2fc06d",
+  "draws_sha256": "b8a8db1a27afa125131bd77f6e648359288cbb4ebc236f3d4ff12129f96c95ba",
+  "distribution_source_sha256": {
+    "application_sha256": "cb795bcb9e1bd13f38557da1b2976b866ec7a2d1e15b4205386b7a133c361b3c",
+    "entrypoint_sha256": "c8e400d5910c69dd9bedde6fe2038433e51309344422d86a430ecab7aafbd31b",
+    "tools_sha256": "ef9559dc277ae89928d69a5ab424594073b2d5eae5243328036c45e477601317"
+  },
+  "source_binding_scope": "Distribution text and paths normalized; recorded execution identities retained; no model refit or new draws."
+}

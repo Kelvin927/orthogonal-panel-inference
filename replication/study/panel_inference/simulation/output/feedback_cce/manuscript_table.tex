@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\caption{Fixed-time CCEP comparison at $N=3200$, $\rho=0.55$; 300 replications per design.}
+\label{tab:feedback-cce}
+\begin{tabularx}{\textwidth}{@{}Yrrr@{}}
+\toprule
+Method & RMSE & Mean SE & Coverage \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{$\kappa=0$}} \\
+Oracle projector & 0.00695 & 0.00668 & 0.943 \\
+CCEP, unit-score variance & 0.00695 & 0.00668 & 0.940 \\
+CCEP, BSW (2026) variance & 0.00695 & 0.00668 & 0.940 \\
+Honest projector, oracle nuisances & 0.00695 & 0.00668 & 0.940 \\
+Full projector, oracle nuisances & 0.00696 & 0.00668 & 0.940 \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textit{$\kappa=2$}} \\
+Oracle projector & 0.00686 & 0.00667 & 0.950 \\
+CCEP, unit-score variance & 0.00859 & 0.00668 & 0.870 \\
+CCEP, BSW (2026) variance & 0.00859 & 0.00839 & 0.950 \\
+Honest projector, oracle nuisances & 0.00859 & 0.00668 & 0.880 \\
+Full projector, oracle nuisances & 0.00859 & 0.00668 & 0.873 \\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "replications": 9999,
+  "units": 1396,
+  "score_multiplier": {
+    "route": "honest_fold",
+    "theta_hat": -0.02679024381686937,
+    "analytic_standard_error": 0.008938333959091826,
+    "multiplier_standard_error": 0.008867680302715628,
+    "standard_error_ratio": 0.9920954333660433,
+    "percentile_ci_95": [
+      -0.044315616375210906,
+      -0.009295604836217173
+    ],
+    "analytic_ci_95": [
+      -0.04430905645848066,
+      -0.009271431175258076
+    ]
+  },
+  "sharp_null_randomization": {
+    "route": "known_design_projector",
+    "assignment": "independent Bernoulli(1/2) gender labels for both profiles and every task",
+    "observed_theta": -0.026681300987125036,
+    "two_sided_monte_carlo_p_value": 0.0021,
+    "null_draw_mean": -7.281139191240309e-05,
+    "null_draw_standard_deviation": 0.008831766247336678,
+    "null_quantiles": {
+      "0.025": -0.01754428413630344,
+      "0.5": -4.6839996391618054e-05,
+      "0.975": 0.0173827796626771
+    }
+  },
+  "scope_warning": "The score multiplier holds fitted nuisances and projectors fixed, and the randomization test is a sharp-null design check using the known projector. Neither is a full-pipeline bootstrap, a proof of no carryover, a learner-rate certificate or independent validation."
+}

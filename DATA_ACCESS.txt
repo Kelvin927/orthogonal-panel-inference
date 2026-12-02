@@ -1,0 +1,25 @@
+APPLICATION DATA: OBTAIN FROM THE ORIGINAL PROVIDER
+
+Method-replication dataset: https://doi.org/10.7910/DVN/THJYQR
+Original-study archive: https://doi.org/10.7910/DVN/25505
+Exact original-format file used by this analysis:
+https://dataverse.harvard.edu/api/access/datafile/2445995?format=original
+
+The method-replication file and original-study archive are different records;
+do not substitute another dataset version or a tab-delimited export.
+Review the provider's current access conditions, citation and terms before
+obtaining or using the data. Raw participant records are not distributed here.
+
+Expected original-format file size: 578720 bytes
+SHA-256: b5d423e9c7e6daa9b0a2708e0e715f025094a51b32eafc3ad2220fa3ef198774
+
+Pass the downloaded file explicitly using reproduce.py --raw. The wrapper
+checks size/hash before copying it to an isolated, ignored run directory.
+The original application source has a download helper, but this wrapper
+requires verified local input, so its fetch step only rechecks existing bytes.
+No data download or network access is necessary for quick_check.py.
+
+The analysis retains 1396 complete respondent panels, five paired-profile
+tasks per respondent. Selection into this subset is part of the inferential
+scope, not evidence that all respondents or the population are represented.
+The saved draws are scalar resampling statistics, not participant records.
